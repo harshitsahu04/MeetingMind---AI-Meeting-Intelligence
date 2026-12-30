@@ -32,7 +32,7 @@ Each tab has its own prompt, rather than one prompt trying to do everything. Lla
 ## Limits
 
 - It works from text. It doesn't record or transcribe audio.
-- I tried it on the four sample meetings, but its accuracy hasn't been measured. Read the action items before you send them to anyone.
+- Its accuracy hasn't been measured. Read the action items before you send them to anyone.
 - The transcript is sent to Groq, so leave out anything confidential.
 
 Built by [Harshit Sahu](https://harshitsahuportfolio.vercel.app).
